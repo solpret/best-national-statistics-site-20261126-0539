@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="NusaStat — portal statistik nasional Indonesia: penduduk, ekonomi, harga, tenaga kerja, kemiskinan, pendidikan, kesehatan, provinsi, dan publikasi.">
+  <meta name="theme-color" content="#0f2a43">
+  <title>NusaStat — Portal Statistik Nasional Indonesia</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <a class="skip-link" href="#app">Lewati ke konten utama</a>
+  <header class="site-header" id="top">
+    <div class="header-inner">
+      <a class="brand" href="#/" aria-label="NusaStat, beranda">
+        <span class="brand-mark" aria-hidden="true">N</span>
+        <span class="brand-copy"><strong>NusaStat</strong><small>Portal Statistik Nasional Indonesia</small></span>
+      </a>
+      <button class="nav-toggle" id="nav-toggle" type="button" aria-expanded="false" aria-controls="primary-nav" aria-label="Buka menu navigasi"><span></span><span></span><span></span></button>
+      <nav class="primary-nav" id="primary-nav" aria-label="Navigasi utama">
+        <a href="#/">Beranda</a>
+        <a href="#/penduduk">Penduduk</a>
+        <a href="#/ekonomi">Ekonomi</a>
+        <a href="#/harga">Harga</a>
+        <a href="#/tenaga-kerja">Tenaga Kerja</a>
+        <a href="#/kemiskinan">Kemiskinan</a>
+        <a href="#/pendidikan">Pendidikan</a>
+        <a href="#/kesehatan">Kesehatan</a>
+        <a href="#/provinsi">Provinsi</a>
+        <a href="#/publikasi">Publikasi</a>
+        <a href="#/jelajah">Jelajah</a>
+        <a href="#/tentang">Tentang</a>
+      </nav>
+      <form class="header-search" id="header-search" role="search" autocomplete="off">
+        <label class="sr-only" for="search-input">Cari halaman, indikator, atau provinsi</label>
+        <input id="search-input" name="q" type="search" placeholder="Cari data…" aria-controls="search-results">
+        <button type="submit" aria-label="Cari"><span aria-hidden="true">⌕</span></button>
+        <div class="search-results" id="search-results" role="listbox" aria-label="Hasil pencarian" hidden></div>
+      </form>
+    </div>
+  </header>
+  <main id="app" tabindex="-1"></main>
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <div>
+        <strong>NusaStat</strong>
+        <p>Portal statistik nasional Indonesia yang menghimpun indikator makro, sosial, dan kewilayahan dalam satu tempat.</p>
+      </div>
+      <div>
+        <strong>Sumber data</strong>
+        <p>BPS, Bank Indonesia, World Bank, dan Kemendagri—Dukcapil. Angka disajikan untuk pemahaman cepat, bukan pengganti publikasi resmi.</p>
+      </div>
+      <div>
+        <strong>Catatan data</strong>
+        <p id="footer-note">Angka dibulatkan; lihat publikasi resmi untuk nilai eksak.</p>
+      </div>
+    </div>
+    <div class="footer-base"><span>© 2026 NusaStat</span><a href="#/tentang">Metodologi & kontak</a><a href="#top">Kembali ke atas ↑</a></div>
+  </footer>
+  <button class="back-to-top" id="back-to-top" type="button" aria-label="Kembali ke atas" hidden>↑</button>
+  <script type="module" src="main.js"></script>
+</body>
+</html>
